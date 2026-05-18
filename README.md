@@ -1,7 +1,5 @@
 # Adaptive RAG Retrieval System
 
-![Architecture](docs/Architecture diagram.png)
-
 An intelligent Retrieval-Augmented Generation (RAG) system that dynamically adapts retrieval strategies based on query complexity.
 
 The system combines:
